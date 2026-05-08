@@ -3,7 +3,7 @@ import sqlJsAsSqlite3 from 'sql.js-as-sqlite3';
 import fs from 'fs';
 
 const isUsingRDS = process.env.RDS_HOSTNAME && process.env.RDS_USERNAME && process.env.RDS_PASSWORD;
-const dbType = process.env.DB_TYPE || 'mysql';
+const dbType = process.env.DB_TYPE || 'postgres';
 const defaultPorts = {
   mysql: 3306,
   postgres: 5432,
@@ -19,7 +19,7 @@ if (isUsingRDS) {
     password: process.env.RDS_PASSWORD,
     host: process.env.RDS_HOSTNAME,
     port: process.env.RDS_PORT || defaultPort,
-    dialect: dbType,
+    dialect: 'postgres',
     logging: false,
     dialectOptions: {
       ssl: {
