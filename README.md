@@ -1,6 +1,5 @@
 ## Intro to the Project
-This is the backend for the [ecommerce-project](https://github.com/SuperSimpleDev/ecommerce-project).
-- 95% of the code was generated with AI.
+This is the backend for the [React-Shop](https://github.com/SuperSimpleDev/ecommerce-project).
 
 ## Video Tutorials
 **Part 1 - Create the Backend:** https://youtu.be/vBprybSmJs8
